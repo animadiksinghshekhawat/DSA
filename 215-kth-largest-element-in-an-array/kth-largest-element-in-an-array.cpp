@@ -24,7 +24,6 @@ public:
     }    
     int findKthLargest(vector<int>& nums, int k) {
         int n=nums.size();
-
         int targetIndex=n-k;
         int left=0;
         int right=n-1;
@@ -33,7 +32,7 @@ public:
             int start=equalrange.first;
             int end=equalrange.second;
             if(targetIndex>=start && targetIndex<=end){
-                return nums[targetIndex];
+                return nums[start];
             }
             else if(targetIndex<start){
                 right=start-1;
